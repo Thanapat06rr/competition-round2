@@ -1,0 +1,12 @@
+{
+  "data_version": "logistics-mock-1",
+  "scope": "all_cleaned_rows",
+  "kpis": {
+    "total_shipments": 1800,
+    "on_time_shipments": 1432,
+    "late_shipments": 368,
+    "on_time_rate_pct": 79.56,
+    "avg_delivery_hours": 33.19,
+    "total_shipping_cost": 160967.0
+  }
+}

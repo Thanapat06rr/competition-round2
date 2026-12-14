@@ -1,0 +1,10 @@
+﻿field,type,description_th,unit
+shipment_id,string,รหัสพัสดุไม่ซ้ำ,
+ship_date,date,วันที่เริ่มจัดส่ง YYYY-MM-DD,
+province,string,จังหวัดปลายทาง,
+service_type,string,มาตรฐานหรือด่วน,
+weight_kg,number,น้ำหนักพัสดุ,kg
+target_hours,integer,เวลาจัดส่งตามเป้าหมาย (มาตรฐาน 48 ด่วน 24),hours
+delivery_hours,integer,เวลาจัดส่งจริง,hours
+shipping_cost,number,ต้นทุนจัดส่งต่อรายการ,THB
+on_time,boolean,จริงเมื่อ delivery_hours <= target_hours,

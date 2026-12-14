@@ -1,0 +1,66 @@
+{
+  "data_version": "logistics-mock-1",
+  "scope": "all_cleaned_rows",
+  "insights": [
+    {
+      "title": "อัตราส่งตรงเวลาโดยรวม",
+      "text": "ส่งตรงเวลา 1,432 จาก 1,800 รายการ (79.56%)",
+      "evidence": {
+        "total_shipments": 1800,
+        "on_time_shipments": 1432,
+        "late_shipments": 368,
+        "on_time_rate_pct": 79.56,
+        "avg_delivery_hours": 33.19,
+        "total_shipping_cost": 160967.0
+      },
+      "recommendation": "ติดตามรายการล่าช้าแยกตามจังหวัดและประเภทบริการ"
+    },
+    {
+      "title": "จังหวัดที่ควรตรวจสอบเพิ่มเติม",
+      "text": "นครพนม มีอัตราตรงเวลาต่ำที่สุด (55.96%) เทียบกับ มุกดาหาร (86.18%)",
+      "evidence": {
+        "นครพนม": {
+          "total_shipments": 302,
+          "on_time_shipments": 169,
+          "late_shipments": 133,
+          "on_time_rate_pct": 55.96,
+          "avg_delivery_hours": 38.12,
+          "total_shipping_cost": 27043.5
+        },
+        "มุกดาหาร": {
+          "total_shipments": 304,
+          "on_time_shipments": 262,
+          "late_shipments": 42,
+          "on_time_rate_pct": 86.18,
+          "avg_delivery_hours": 32.31,
+          "total_shipping_cost": 27036.5
+        }
+      },
+      "recommendation": "ตรวจสอบสาเหตุความล่าช้าก่อนตัดสินใจปรับปรุงเส้นทาง"
+    },
+    {
+      "title": "เปรียบเทียบบริการ",
+      "text": "บริการด่วนใช้เวลาเฉลี่ย 20.17 ชั่วโมง และบริการมาตรฐาน 38.30 ชั่วโมง",
+      "evidence": {
+        "ด่วน": {
+          "total_shipments": 508,
+          "on_time_shipments": 387,
+          "late_shipments": 121,
+          "on_time_rate_pct": 76.18,
+          "avg_delivery_hours": 20.17,
+          "total_shipping_cost": 55377.5
+        },
+        "มาตรฐาน": {
+          "total_shipments": 1292,
+          "on_time_shipments": 1045,
+          "late_shipments": 247,
+          "on_time_rate_pct": 80.88,
+          "avg_delivery_hours": 38.3,
+          "total_shipping_cost": 105589.5
+        }
+      },
+      "recommendation": "พิจารณาเวลาเทียบกับเป้าหมายของแต่ละบริการ ไม่ใช้เวลาเฉลี่ยเพียงอย่างเดียว"
+    }
+  ],
+  "limitation": "ข้อมูลจำลอง ไม่ใช่ผลประกอบการจริง; insights เป็นภาพรวมทั้งชุด ไม่เปลี่ยนตามตัวกรอง"
+}

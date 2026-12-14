@@ -1,0 +1,46 @@
+{
+  "data_version": "logistics-mock-1",
+  "synthetic": true,
+  "domain": "parcel_delivery",
+  "rows": 1800,
+  "raw_rows": 1840,
+  "date_min": "2026-01-01",
+  "date_max": "2026-11-30",
+  "currency": "THB",
+  "primary_key": "shipment_id",
+  "files": {
+    "cleaned_data.csv": {
+      "sha256": "94d4abc05db3853d76aff4b7790b919fd400aadb23a82f632101aa5b7d84ae43"
+    },
+    "cleaning_log.csv": {
+      "sha256": "3abec8304a89be64b9f1830ae80c91885e77b15bddc40aec8cd36cd00d68d8e2"
+    },
+    "dashboard_data.json": {
+      "sha256": "94f8da510ee325a0d40abf82c6246178326c6345f04ebb316fcd14bdd4108aa0"
+    },
+    "data_contract.md": {
+      "sha256": "1f630dc2e4d83724338b62262878f8bcea2d01270f186154079a4f84ce4b7ee3"
+    },
+    "data_dictionary.csv": {
+      "sha256": "8e62af7f5327a3bcb7a5e553a245f35e4f61cf4ba5a5d7c084e045bfa3444695"
+    },
+    "insights.json": {
+      "sha256": "08951da77dea2601891bc64a878083ed5442cd229b8fb5155fb23ed6f44a4215"
+    },
+    "kpi.json": {
+      "sha256": "eb3ee35a7c09cc30741f4ad2ff48e871edf38db12feef77921122822bc1180d1"
+    },
+    "quality_report.json": {
+      "sha256": "296f86d6d86d47f56dcec6980714025a5e0292ff8e59fbb124bca05e94658339"
+    },
+    "raw_data.csv": {
+      "sha256": "0560d310fcc4a5ec91b077ced83442727c39950f35420308cbc9387bc427764a"
+    },
+    "reproduce.py": {
+      "sha256": "0dc11f4a0aef369dfbd02ca4d4f9b347f8642ae33cd23454b64625f598002aae"
+    },
+    "verification_report.json": {
+      "sha256": "c303126102f70418b04867eb8f79065aadd49a1719701423af4452574ab8f234"
+    }
+  }
+}

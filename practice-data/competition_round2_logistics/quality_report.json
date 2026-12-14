@@ -1,0 +1,26 @@
+{
+  "data_version": "logistics-mock-1",
+  "raw_rows": 1840,
+  "cleaned_rows": 1800,
+  "removed_rows": 40,
+  "removals_by_reason": {
+    "exact_duplicate": 25,
+    "invalid_or_missing_province": 5,
+    "invalid_delivery_hours": 5,
+    "invalid_shipping_cost": 5
+  },
+  "missing_cells_before": 5,
+  "missing_cells_after": 0,
+  "duplicate_rows_before": 25,
+  "duplicate_rows_after": 0,
+  "unique_shipment_ids_after": 1800,
+  "rules": [
+    "Remove exact duplicates first",
+    "Exclude invalid records; keep original raw file unchanged",
+    "Derive on_time using delivery_hours <= target_hours"
+  ],
+  "limitations": [
+    "Synthetic completed shipments only; no cancelled or in-transit shipments",
+    "No causal claims or real-world business conclusions"
+  ]
+}
